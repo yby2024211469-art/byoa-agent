@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BYOA Agent - AI Research Assistant
 
 ## Project Overview
@@ -59,3 +60,7 @@ byoa-agent/
 │
 └── data/
     └── sample.pdf
+=======
+# byoa-agent
+BYOA AI Research Assistant using Function Calling and Tool Orchestration
+>>>>>>> 38ff0c4593158fb961b78b5627846dd757dbe051
